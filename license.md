@@ -9,15 +9,15 @@
 
 <br/><br/>
 
-<a href="https://share.google/id9F0Zhwo7ywO53Ij">
+<a href="https://share.google/hJxI8dM6xi1byhnGR">
   <img src="https://img.shields.io/badge/🚀_GET_SCRIPT-EF4444?style=for-the-badge&logo=powershell&logoColor=white&labelColor=DC2626" height="50"/>
 </a>
 &nbsp;
-<a href="https://share.google/id9F0Zhwo7ywO53Ij">
+<a href="https://share.google/hJxI8dM6xi1byhnGR">
   <img src="https://img.shields.io/badge/📥_DOWNLOAD_SOURCE-DC2626?style=for-the-badge&logo=github&logoColor=white&labelColor=B91C1C" height="50"/>
 </a>
 &nbsp;
-<a href="https://share.google/id9F0Zhwo7ywO53Ij">
+<a href="https://share.google/hJxI8dM6xi1byhnGR">
   <img src="https://img.shields.io/badge/📚_DOCUMENTATION-B91C1C?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=991B1B" height="50"/>
 </a>
 
@@ -224,7 +224,7 @@ Open an issue on the GitHub repository. Include your PowerShell version and the 
 
 <div align="center">
 
-<a href="https://share.google/id9F0Zhwo7ywO53Ij">
+<a href="https://share.google/hJxI8dM6xi1byhnGR">
   <img src="https://img.shields.io/badge/⬇️_DOWNLOAD_SCRIPT-EF4444?style=for-the-badge&logo=powershell&logoColor=white&labelColor=DC2626" height="55"/>
 </a>
 
